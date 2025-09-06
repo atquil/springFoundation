@@ -20,6 +20,6 @@ public class SwaggerConfig {
 
 ```
 🔗 Accessing Swagger UI
-```groovy
+```text
 http://localhost:8080/swagger-ui.html
 ```
