@@ -1,0 +1,20 @@
+logging:
+    level:
+      root: DEBUG
+
+value:
+  from:
+    properties: "values from dev profile"
+server:
+  port: 8082
+
+
+# Enable the message service bean creation
+message:
+  enabled: true
+
+# Message to display in the service
+custom:
+  message: "message from dev-properties file"
+
+

@@ -1,0 +1,53 @@
+spring:
+  application:
+    name: springFoundation
+  profiles:
+    active: default
+    #active: dev,debug
+
+#logging:
+#    level:
+#      root: DEBUG
+
+value:
+  from:
+    properties: value from properties
+server:
+  port: 8081
+
+
+# Enable the message service bean creation
+message:
+  enabled: true
+
+# Message to display in the service
+custom:
+  message: "message from properties file"
+
+
+
+
+
+
+
+---
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+  # ✅ Datasource configuration for 'dev' profile only
+  # This block is loaded only when 'dev' is active
+  datasource:
+    url: jdbc:h2:mem:devdb
+
+---
+spring:
+  config:
+    activate:
+      on-profile: production
+
+  # ✅ Datasource configuration for 'production' profile only
+  # Will be ignored unless 'production' is explicitly activated
+  datasource:
+    url: jdbc:mysql://prod-server/mydb
